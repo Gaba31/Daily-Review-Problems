@@ -1,0 +1,26 @@
+brijesh
+Scenario 4: Employee Salary Distribution
+HR wants salary insights.
+Tasks:
+Generate salaries for 200 employees.
+
+
+Assign departments randomly.
+
+
+Calculate:
+
+
+Average salary per department
+
+
+Highest and lowest paid departments
+
+
+Plot:
+
+
+Boxplot of salaries by department
+
+
+Histogram of overall salary distribution
